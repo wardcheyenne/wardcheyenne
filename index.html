@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheyenne Ward &mdash; AI Engineer &amp; Researcher</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="progress-bar"></div>
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- NAV -->
+    <nav id="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">CW</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#research">Research</a>
+                <a href="#presentations">Presentations</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <button class="nav-menu-btn" id="menuBtn" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about"        class="mobile-link">About</a>
+        <a href="#research"     class="mobile-link">Research</a>
+        <a href="#presentations" class="mobile-link">Presentations</a>
+        <a href="#experience"   class="mobile-link">Experience</a>
+        <a href="#projects"     class="mobile-link">Projects</a>
+        <a href="#contact"      class="mobile-link">Contact</a>
+    </div>
+
+    <!-- ================================================================
+         HERO
+    ================================================================ -->
+    <section id="hero">
+        <div class="hero-text">
+            <p class="hero-greeting">Greetings!</p>
+            <h1 class="hero-name">Cheyenne<br>Ward</h1>
+            <p class="hero-role"><span class="typed"></span><span class="cursor-blink">|</span></p>
+            <p class="hero-tagline">AI Engineer &middot; Researcher &middot; Mathematician</p>
+            <div class="hero-btns">
+                <a href="#research" class="btn-primary">View Research</a>
+                <a href="#contact"  class="btn-outline">Get in Touch</a>
+            </div>
+            <div class="social-row">
+                <a href="https://www.github.com/wardcheyenne" target="_blank" aria-label="GitHub" class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="19" height="19"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/ward-cheyenne" target="_blank" aria-label="LinkedIn" class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="19" height="19"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                </a>
+                <a href="mailto:wardlcheyenne@gmail.com" aria-label="Email" class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="19" height="19"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </a>
+                <a href="https://math.stackexchange.com/users/1589400/cheyenneward" target="_blank" aria-label="Math StackExchange" class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="19" height="19"><path d="M4 19h16M4 15l3-8 5 5 3-4 3 7"/></svg>
+                </a>
+            </div>
+        </div>
+        <div class="hero-photo">
+            <div class="photo-wrapper">
+                <div class="photo-spin-ring"></div>
+                <img src="profile-pic.jpeg" alt="Cheyenne Ward">
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <div class="stats-bar">
+        <div class="stat-item reveal"><span class="stat-num" data-count="5">0</span><span class="stat-label">Research Groups</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-item reveal"><span class="stat-num" data-count="3">0</span><span class="stat-label">Papers in Prep</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-item reveal"><span class="stat-num" data-count="3" data-suffix="×">0</span><span class="stat-label">Dean's List</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-item reveal"><span class="stat-num" data-count="35" data-prefix="$" data-suffix="K+">0</span><span class="stat-label">In Scholarships</span></div>
+    </div>
+
+    <!-- ================================================================
+         ABOUT & EDUCATION
+    ================================================================ -->
+    <section id="about" class="section alt-bg">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-tag">Background</span>
+                <h2>About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>I am an AI Engineer and Applied Mathematics researcher building at the intersection of machine learning systems and theoretical foundations. My work spans LLM evaluation and alignment, ML pipeline development, and novel research in Topological Data Analysis and manifold learning.</p>
+                    <p>I'm open to industry AI engineering roles (LLM evaluation, ML research engineering, applied AI) as well as PhD opportunities in TDA, geometric machine learning, or computational biology. Feel free to reach out!</p>
+                </div>
+                <div class="edu-card-main reveal">
+                    <div class="edu-card-header">
+                        <div>
+                            <h3 class="edu-school">California State University, San Bernardino</h3>
+                            <p class="edu-dates">August 2021 &mdash; May 2026</p>
+                        </div>
+                    </div>
+                    <div class="degree-list">
+                        <div class="degree-row">
+                            <span class="degree-pill bs">B.S. Mathematics</span>
+                            <span class="degree-pill bs">B.S. Computer Science</span>
+                        </div>
+                        <div class="degree-row">
+                            <span class="degree-pill minor">Minor: Applied Physics</span>
+                            <span class="degree-pill minor">Minor: Data Science</span>
+                        </div>
+                    </div>
+                    <div class="edu-honors">
+                        <span class="honor-chip">&#x1F3C5; Dean's List &times;3</span>
+                        <span class="honor-chip">&#x1F3C5; ExCELS Scholar &mdash; $10,000</span>
+                        <span class="honor-chip">&#x1F3C5; Cal-Bridge Scholar &mdash; $15,000</span>
+                        <span class="honor-chip">&#x1F4DA; LSAMP Scholar</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         RESEARCH
+    ================================================================ -->
+    <section id="research" class="section">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-tag">Active &amp; Past Research</span>
+                <h2>Research</h2>
+                <p class="section-sub">Developing novel methods in topological data analysis, manifold learning, and machine learning across multiple research institutions.</p>
+            </div>
+
+            <div class="research-filter reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="past">Past</button>
+            </div>
+
+            <div class="research-card reveal" data-status="active">
+                <div class="research-card-header">
+                    <div class="research-meta">
+                        <span class="research-org">NASA Jet Propulsion Laboratory</span>
+                        <span class="research-badge active">Active</span>
+                    </div>
+                    <span class="research-dates">January 2023 &mdash; Present</span>
+                </div>
+                <p class="entry-summary">I am working on a neural network for satellite imagery analysis.</p>
+            </div>
+
+            <div class="research-card reveal" data-status="active">
+                <div class="research-card-header">
+                    <div class="research-meta">
+                        <span class="research-org">University of California, Berkeley</span>
+                        <span class="research-badge active">Active</span>
+                    </div>
+                    <span class="research-dates">September 2024 &mdash; Present</span>
+                </div>
+                <p class="entry-summary">I am working on topological data analysis methods for directed graph structures.</p>
+            </div>
+
+            <div class="research-card reveal" data-status="active">
+                <div class="research-card-header">
+                    <div class="research-meta">
+                        <span class="research-org">Northeastern University</span>
+                        <span class="research-badge active">Active</span>
+                    </div>
+                    <span class="research-dates">November 2024 &mdash; Present</span>
+                </div>
+                <p class="entry-summary">I am working on new approaches to improving the theoretical foundations of neural networks.</p>
+            </div>
+
+            <div class="research-card reveal" data-status="active">
+                <div class="research-card-header">
+                    <div class="research-meta">
+                        <span class="research-org">University of California, San Diego</span>
+                        <span class="research-badge active">Active</span>
+                    </div>
+                    <span class="research-dates">November 2022 &mdash; Present</span>
+                </div>
+                <p class="research-title">Neural Linkage Learning for Agglomerative Tree Construction</p>
+                <p class="entry-summary">I am working on a neural network approach to hierarchical clustering.</p>
+            </div>
+
+            <div class="research-card reveal" data-status="active">
+                <div class="research-card-header">
+                    <div class="research-meta">
+                        <span class="research-org">University of California, San Diego</span>
+                        <span class="research-badge active">Active</span>
+                    </div>
+                    <span class="research-dates">November 2022 &mdash; Present</span>
+                </div>
+                <p class="research-title">Low Distortion Local Random Fourier Features (LDLRF)</p>
+                <p class="entry-summary">I am working on new approaches to manifold learning and dimensionality reduction.</p>
+            </div>
+
+            <div class="research-card reveal" data-status="past">
+                <div class="research-card-header">
+                    <div class="research-meta">
+                        <span class="research-org">University of California, San Diego</span>
+                        <span class="research-badge past">Past</span>
+                    </div>
+                    <span class="research-dates">November 2022 &mdash; 2023</span>
+                </div>
+                <p class="research-title">Predicting Reversals in Earth's Magnetic Axial Dipole</p>
+                <p class="entry-summary">I simulated Earth's magnetic axial dipole using deterministic chaotic differential equations in MATLAB, then applied Support Vector Machines to identify potential magnetic reversal thresholds. Presented at the <em>2023 Meeting of the Minds Conference</em>.</p>
+            </div>
+
+            <div class="research-card reveal" data-status="past">
+                <div class="research-card-header">
+                    <div class="research-meta">
+                        <span class="research-org">California State University, San Bernardino</span>
+                        <span class="research-badge past">Past</span>
+                    </div>
+                    <span class="research-dates">March 2022 &mdash; August 2022</span>
+                </div>
+                <p class="entry-summary">I used Electronic Health Records to develop a predictive model for Pediatric Sleep Apnea in Python and R. I also collaborated with medical doctors at the University of Ohio to build a statistical model evaluating the clinical effectiveness of a novel cardiac support device.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         PRESENTATIONS
+    ================================================================ -->
+    <section id="presentations" class="section">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-tag">Conference Talks &amp; Proceedings</span>
+                <h2>Presentations &amp; Conference Proceedings</h2>
+            </div>
+            <div class="pres-list">
+                <div class="pres-item reveal">
+                    <span class="pres-date">Aug 2025</span>
+                    <div class="pres-body">
+                        <h3>Neural Linkage Learning for Agglomerative Tree Construction</h3>
+                        <p>UC San Diego &mdash; Summer Research Conference (SRC)</p>
+                        <span class="pres-type">Oral</span>
+                    </div>
+                </div>
+                <div class="pres-item reveal">
+                    <span class="pres-date">May 2025</span>
+                    <div class="pres-body">
+                        <h3>Covariance and Network Analyses of High Dimensional RNA-Seq of cell-free mRNA for Alzheimer's Disease</h3>
+                        <p>Los Alamos SFAF</p>
+                        <div class="pres-type-group">
+                            <span class="pres-type">Oral &amp; Poster</span>
+                            <span class="pres-type">Conference Proceedings</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="pres-item reveal">
+                    <span class="pres-date">May 2023</span>
+                    <div class="pres-body">
+                        <h3>Predicting Reversals in Earth's Magnetic Axial Dipole</h3>
+                        <p>Meeting of the Minds Conference</p>
+                        <span class="pres-type">Oral &amp; Poster</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         INDUSTRY EXPERIENCE
+    ================================================================ -->
+    <section id="experience" class="section alt-bg">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-tag">Industry</span>
+                <h2>Work Experience</h2>
+                <p class="section-sub">Applied machine learning and data science across pharmaceuticals, biotech, AI safety, and social impact.</p>
+            </div>
+            <div class="exp-grid">
+
+                <div class="exp-card reveal">
+                    <div class="exp-card-top">
+                        <div>
+                            <h3>Handshake AI Solutions</h3>
+                            <p class="exp-role">AI Engineer</p>
+                        </div>
+                        <span class="exp-date">Nov 2025 &mdash; Present</span>
+                    </div>
+                    <p class="entry-summary">I develop codebases in Python and C++ to challenge LLM performance on engineering tasks, and investigate reasoning traces using chain-of-thought analysis to detect misalignment, data leakage, and unsafe model behavior. I deliver structured evaluation reports using model safety and alignment frameworks, contributing directly to iterative model development cycles. Day-to-day I maintain shared evaluation codebases on GitHub using feature branches and pull requests, and I've built reusable benchmarking utilities and annotation frameworks shared across multiple model assessment pipelines.</p>
+                    <div class="exp-tags">
+                        <span class="tag sm">LLM Evaluation</span><span class="tag sm">Model Alignment</span><span class="tag sm">AI Safety</span><span class="tag sm">Python</span><span class="tag sm">C++</span><span class="tag sm">GitHub</span>
+                    </div>
+                </div>
+
+                <div class="exp-card reveal">
+                    <div class="exp-card-top">
+                        <div>
+                            <h3>Cultivate Food Rescue</h3>
+                            <p class="exp-role">Data Science Intern</p>
+                        </div>
+                        <span class="exp-date">Aug &mdash; Dec 2025</span>
+                    </div>
+                    <p class="entry-summary">I developed a statistical model to quantify regional food insecurity using demographic and donation data spanning 20 counties and over 500,000 households. I also built an interactive mapping tool that helps users locate nearby food pantries and their operating hours, improving access to food distribution services for communities experiencing food insecurity.</p>
+                    <div class="exp-tags">
+                        <span class="tag sm">Statistical Modeling</span><span class="tag sm">GIS / Mapping</span><span class="tag sm">Food Security</span>
+                    </div>
+                </div>
+
+                <div class="exp-card reveal">
+                    <div class="exp-card-top">
+                        <div>
+                            <h3>SuperfluidDX</h3>
+                            <p class="exp-role">Data Science Intern</p>
+                        </div>
+                        <span class="exp-date">Aug 2024 &mdash; May 2025</span>
+                    </div>
+                    <p class="entry-summary">I processed and analyzed large-scale cell-free mRNA biomarker datasets containing over 100,000 gene expression measurements as part of an Alzheimer's disease benchmarking study. I identified disease-associated gene interaction patterns using Spearman correlation, then applied PCA and logistic regression with K-fold cross-validation to model sex-based differences in transcriptomic networks across patient cohorts.</p>
+                    <div class="exp-tags">
+                        <span class="tag sm">Genomics</span><span class="tag sm">PCA</span><span class="tag sm">Logistic Regression</span><span class="tag sm">Alzheimer's</span>
+                    </div>
+                </div>
+
+                <div class="exp-card reveal">
+                    <div class="exp-card-top">
+                        <div>
+                            <h3>Elanco</h3>
+                            <p class="exp-role">Data Science Intern</p>
+                        </div>
+                        <span class="exp-date">Aug 2023 &mdash; Jan 2024</span>
+                    </div>
+                    <p class="entry-summary">I designed and built a knowledge graph integrating multi-modal biomedical datasets including drugs, targets, and diseases, consolidating over 200 Parquet files with more than two million rows using Python and DuckDB. I then applied Graph Attention Networks and Graph Convolutional Networks to model complex biological networks and surface patterns relevant to drug target identification across human and animal datasets.</p>
+                    <div class="exp-tags">
+                        <span class="tag sm">Knowledge Graphs</span><span class="tag sm">GAT / GCN</span><span class="tag sm">DuckDB</span><span class="tag sm">Drug Discovery</span>
+                    </div>
+                </div>
+
+                <div class="exp-card reveal">
+                    <div class="exp-card-top">
+                        <div>
+                            <h3>Merck</h3>
+                            <p class="exp-role">Data Science Intern</p>
+                        </div>
+                        <span class="exp-date">Aug 2022 &mdash; May 2023</span>
+                    </div>
+                    <p class="entry-summary">I fine-tuned a BERT-based NLP model to extract biomedical entities and relationships from scientific literature, then built a full-stack application using React and AWS EC2 to make that data searchable by researchers. I also integrated the extracted data into a Neo4j knowledge graph with fuzzy search capabilities, enabling efficient exploration of complex biomedical relationships across drug, gene, and disease datasets.</p>
+                    <div class="exp-tags">
+                        <span class="tag sm">BERT Fine-Tuning</span><span class="tag sm">NLP</span><span class="tag sm">Neo4j</span><span class="tag sm">AWS</span>
+                    </div>
+                </div>
+
+                <div class="exp-card reveal">
+                    <div class="exp-card-top">
+                        <div>
+                            <h3>Naval Surface Warfare Center</h3>
+                            <p class="exp-role">Software Engineer Intern</p>
+                        </div>
+                        <span class="exp-date">Jun &mdash; Aug 2021</span>
+                    </div>
+                    <p class="entry-summary">I developed a Python pipeline to automatically identify AR44 naval systems at the package level and update their cybersecurity compliance status according to current standards. I also built an automated alert system that flagged outdated systems and sent email notifications to engineering teams, meaningfully reducing the time spent on compliance tracking. I maintained all pipeline code on GitHub with a clean commit history and documentation so any team member could reproduce or extend the system.</p>
+                    <div class="exp-tags">
+                        <span class="tag sm">Python</span><span class="tag sm">Cybersecurity</span><span class="tag sm">Automation</span><span class="tag sm">GitHub</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         SKILLS
+    ================================================================ -->
+    <section id="skills" class="section">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-tag">Technical Toolkit</span>
+                <h2>Skills</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-group reveal">
+                    <h4>Programming</h4>
+                    <div class="skill-tags">
+                        <span class="tag">Python</span><span class="tag">TypeScript</span><span class="tag">C++</span><span class="tag">SQL</span><span class="tag">R</span><span class="tag">MATLAB</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal">
+                    <h4>Machine Learning</h4>
+                    <div class="skill-tags">
+                        <span class="tag">PyTorch</span><span class="tag">TensorFlow</span><span class="tag">Scikit-learn</span><span class="tag">BERT Fine-Tuning</span><span class="tag">GNN / GAT / GCN</span><span class="tag">PCA</span><span class="tag">SVM</span><span class="tag">K-Fold CV</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal">
+                    <h4>LLM &amp; AI Systems</h4>
+                    <div class="skill-tags">
+                        <span class="tag">LLM Evaluation</span><span class="tag">Chain-of-Thought Analysis</span><span class="tag">Model Alignment</span><span class="tag">Safety &amp; Alignment Frameworks</span><span class="tag">Benchmark Design</span><span class="tag">RLHF Feedback</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal">
+                    <h4>Research Methods</h4>
+                    <div class="skill-tags">
+                        <span class="tag">Topological Data Analysis</span><span class="tag">Manifold Learning</span><span class="tag">Random Fourier Features</span><span class="tag">Knowledge Graphs</span><span class="tag">Feature Engineering</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal">
+                    <h4>Data &amp; Cloud</h4>
+                    <div class="skill-tags">
+                        <span class="tag">Pandas / NumPy / SciPy</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">DuckDB</span><span class="tag">AWS</span><span class="tag">BigQuery</span><span class="tag">Databricks</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal">
+                    <h4>Engineering &amp; Tools</h4>
+                    <div class="skill-tags">
+                        <span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">GitHub Actions</span><span class="tag">CI/CD</span><span class="tag">CMake</span><span class="tag">pybind11</span><span class="tag">Jupyter</span><span class="tag">Tableau</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         PERSONAL PROJECTS
+    ================================================================ -->
+    <section id="projects" class="section alt-bg">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-tag">Open Source</span>
+                <h2>Personal Projects</h2>
+                <p class="section-sub">Side projects exploring systems programming, AI agent frameworks, and scientific computing, all maintained on GitHub with CI pipelines.</p>
+            </div>
+            <div class="projects-list">
+
+                <div class="project-card reveal">
+                    <div class="project-card-top">
+                        <div class="project-title-row">
+                            <h3>physim</h3>
+                            <a href="https://github.com/wardcheyenne/physim" target="_blank" class="project-gh-link" aria-label="GitHub">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                        <div class="project-meta-row">
+                            <span class="project-lang lang-cpp">C++</span>
+                            <span class="project-date">May &ndash; Jul 2026</span>
+                        </div>
+                    </div>
+                    <p class="entry-summary">I built physim as a high-performance C++ N-body physics simulation engine. It supports Euler and RK4 time integration, gravitational, electrostatic, and spring forces, and elastic sphere collision detection, using OpenMP-parallelized force accumulation and an octree spatial broadphase for scalable performance. I also exposed the full simulation API to Python via pybind11 bindings, so researchers can drive and analyze simulations without touching the C++ layer. Includes a solar system orbital example and a charged particle simulation, built on CMake and maintained with GitHub Actions CI.</p>
+                    <div class="project-tags">
+                        <span class="tag">C++20</span><span class="tag">CMake</span><span class="tag">OpenMP</span><span class="tag">pybind11</span><span class="tag">N-body Simulation</span><span class="tag">Scientific Computing</span><span class="tag">GitHub Actions</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-card-top">
+                        <div class="project-title-row">
+                            <h3>agentcore</h3>
+                            <a href="https://github.com/wardcheyenne/agentcore" target="_blank" class="project-gh-link" aria-label="GitHub">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                        <div class="project-meta-row">
+                            <span class="project-lang lang-ts">TypeScript</span>
+                            <span class="project-date">Mar &ndash; Apr 2026</span>
+                        </div>
+                    </div>
+                    <p class="entry-summary">I designed agentcore as a TypeScript framework for building AI agents that hold up in production. The core is composable: a ToolRegistry handles tool dispatch, MemoryManager keeps context windows coherent under overflow, and WorkflowEngine runs concurrent async tasks with configurable concurrency limits. On top of that sit a PluginManager for loading tool bundles at runtime and an Orchestrator for running multiple agents in parallel with fail-fast semantics. Ships as a single-entry-point library with OpenAI and Azure client wrappers, TypeScript type-checking in CI, and a Jest test suite on Node 20.</p>
+                    <div class="project-tags">
+                        <span class="tag">TypeScript</span><span class="tag">AI Agents</span><span class="tag">Tool Use</span><span class="tag">Agentic Systems</span><span class="tag">OpenAI API</span><span class="tag">Jest</span><span class="tag">GitHub Actions</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-card-top">
+                        <div class="project-title-row">
+                            <h3>biopipeline</h3>
+                            <a href="https://github.com/wardcheyenne/biopipeline" target="_blank" class="project-gh-link" aria-label="GitHub">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                        <div class="project-meta-row">
+                            <span class="project-lang lang-py">Python</span>
+                            <span class="project-date">Nov 2025 &ndash; Feb 2026</span>
+                        </div>
+                    </div>
+                    <p class="entry-summary">I built biopipeline as a pip-installable Python library for bioinformatics researchers who want a clean toolkit without a lot of setup. It handles FASTA, FASTQ, and GenBank file parsing, local pairwise sequence alignment via Smith-Waterman, and a composable pipeline system where processing steps can be chained or run in batch. A YAML-driven config and a CLI let researchers run common analyses without writing Python. Ships with comprehensive unit tests, and CI runs pytest across Python 3.10&ndash;3.12 via GitHub Actions.</p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span><span class="tag">Bioinformatics</span><span class="tag">Smith-Waterman</span><span class="tag">Reusable Library</span><span class="tag">CLI</span><span class="tag">pytest</span><span class="tag">GitHub Actions</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         HONORS
+    ================================================================ -->
+    <section id="honors" class="section alt-bg">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-tag">Recognition</span>
+                <h2>Honors &amp; Awards</h2>
+            </div>
+            <div class="honors-grid">
+                <div class="honor-card reveal"><span class="honor-year">2025</span><div><h4>Dean's List</h4><p>3.8 GPA &mdash; 18 units</p></div></div>
+                <div class="honor-card reveal"><span class="honor-year">2025</span><div><h4>ExCELS Scholar</h4><p>$10,000 &mdash; Academic Achievement</p></div></div>
+                <div class="honor-card reveal"><span class="honor-year">2024</span><div><h4>Cal-Bridge Scholar</h4><p>$15,000 Scholarship</p></div></div>
+                <div class="honor-card reveal"><span class="honor-year">2024</span><div><h4>Dean's List</h4><p>3.8 GPA &mdash; 14 units</p></div></div>
+                <div class="honor-card reveal"><span class="honor-year">2023</span><div><h4>Dean's List</h4><p>4.0 GPA &mdash; 16 units</p></div></div>
+                <div class="honor-card reveal"><span class="honor-year">2023</span><div><h4>Undergraduate Summer Research Grant</h4><p>$5,000 &mdash; CSUSB</p></div></div>
+                <div class="honor-card reveal"><span class="honor-year">2023</span><div><h4>LSAMP Scholar</h4><p>$1,000 &mdash; Research Grant</p></div></div>
+                <div class="honor-card reveal"><span class="honor-year">2022</span><div><h4>SCURR Research Grant</h4><p>$1,000 &mdash; Southern California Conferences for Undergraduate Research</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         FUN FACTS
+    ================================================================ -->
+    <section class="section">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <span class="section-tag">Beyond the Research</span>
+                <h2>A Bit About Me</h2>
+            </div>
+            <div class="funfacts-grid">
+                <div class="funfact-card reveal">
+                    <span class="funfact-icon">&#x270B;</span>
+                    <h4>Ambidextrous</h4>
+                    <p>I'm ambidextrous</p>
+                </div>
+                <div class="funfact-card reveal">
+                    <span class="funfact-icon">&#x1F3B9;</span>
+                    <h4>Piano &amp; Guitar</h4>
+                    <p>I play piano and guitar</p>
+                </div>
+                <div class="funfact-card reveal">
+                    <span class="funfact-icon">&#x1F331;</span>
+                    <h4>Gardening</h4>
+                    <p>I enjoy gardening</p>
+                </div>
+                <div class="funfact-card reveal">
+                    <span class="funfact-icon">&#x1F4D0;</span>
+                    <h4>Math Book Collector</h4>
+                    <p>I love collecting math books</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         CONTACT
+    ================================================================ -->
+    <section id="contact" class="section alt-bg">
+        <div class="section-inner">
+            <div class="contact-layout">
+                <div class="contact-info reveal">
+                    <span class="section-tag">Let's Connect</span>
+                    <h2 class="contact-heading">Get in Touch</h2>
+                    <p>I'm open to industry AI engineering roles (LLM evaluation, ML research engineering, applied AI) and PhD opportunities in topological data analysis, geometric machine learning, or computational biology. I'm also happy to discuss research collaborations or any intersection of the two.</p>
+                    <div class="contact-links">
+                        <a href="mailto:wardlcheyenne@gmail.com" class="contact-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="17" height="17"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            wardlcheyenne@gmail.com
+                        </a>
+                        <a href="https://www.linkedin.com/in/ward-cheyenne" target="_blank" class="contact-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            LinkedIn
+                        </a>
+                        <a href="https://www.github.com/wardcheyenne" target="_blank" class="contact-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal"
+                      action="https://formspree.io/f/YOUR_FORM_ID"
+                      method="POST">
+                    <div class="form-group">
+                        <label for="cf-name">Name</label>
+                        <input type="text" id="cf-name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cf-email">Email</label>
+                        <input type="email" id="cf-email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cf-subject">Subject</label>
+                        <input type="text" id="cf-subject" name="subject" placeholder="PhD inquiry, collaboration, etc.">
+                    </div>
+                    <div class="form-group">
+                        <label for="cf-message">Message</label>
+                        <textarea id="cf-message" name="message" rows="5" placeholder="Your message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary form-submit">Send Message</button>
+                    <p class="form-note" id="form-status"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Cheyenne Ward &mdash; AI Engineer &middot; Researcher &middot; Mathematician</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
