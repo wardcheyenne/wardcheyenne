@@ -236,39 +236,3 @@ spySections.forEach(id => {
     const el = document.getElementById(id);
     if (el) spyObserver.observe(el);
 });
-
-/* ============================================================
-   CONTACT FORM  –  Formspree async submit
-   ============================================================ */
-const contactForm   = document.querySelector('.contact-form');
-const formStatus    = document.getElementById('form-status');
-
-if (contactForm) {
-    contactForm.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        const btn = contactForm.querySelector('.form-submit');
-        btn.textContent = 'Sending…';
-        btn.disabled = true;
-
-        try {
-            const res = await fetch(contactForm.action, {
-                method: 'POST',
-                body: new FormData(contactForm),
-                headers: { 'Accept': 'application/json' }
-            });
-            if (res.ok) {
-                formStatus.textContent = 'Message sent — I\'ll be in touch soon!';
-                formStatus.className = 'form-note success';
-                contactForm.reset();
-            } else {
-                throw new Error();
-            }
-        } catch {
-            formStatus.textContent = 'Something went wrong. Try emailing me directly.';
-            formStatus.className = 'form-note error';
-        } finally {
-            btn.textContent = 'Send Message';
-            btn.disabled = false;
-        }
-    });
-}
